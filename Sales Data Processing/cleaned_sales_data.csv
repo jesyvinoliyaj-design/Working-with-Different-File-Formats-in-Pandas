@@ -1,0 +1,8 @@
+OrderID,Product,Category,Price,Quantity,Purchase_Date,Region,Revenue
+1001,Laptop,Electronics,800.0,2,2024-01-01,East,1600.0
+1002,Phone,Electronics,500.0,5,2024-01-02,West,2500.0
+1003,Shoes,Fashion,500.0,4,2024-01-03,East,2000.0
+1004,Watch,Fashion,150.0,3,2024-01-03,West,450.0
+1003,Shoes,Fashion,60.0,4,2024-01-03,East,240.0
+1005,Laptop,Electronics,850.0,1,2024-01-04,East,850.0
+1006,Shoes,Fashion,65.0,6,2024-01-05,West,390.0

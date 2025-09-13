@@ -1,0 +1,7 @@
+Feedback_ID,Customer_Name,Product,Rating,Feedback,Date
+1,Alice,Laptop,5.0,Excellent product!,2024-01-01
+2,Bob,Phone,4.0,"Good, but delivery was late.",2024-01-02
+3,Charlie,Shoes,3.0,Average quality.,2024-01-03
+4,David,Watch,5.0,Loved it!,2024-01-03
+5,Eve,Laptop,,,2024-01-04
+6,Frank,Shoes,4.0,Satisfactory.,2024-01-05

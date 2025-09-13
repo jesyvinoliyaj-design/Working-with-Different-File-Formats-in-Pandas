@@ -1,0 +1,98 @@
+[
+    {
+        "Feedback_ID":1,
+        "Customer_Name":"Alice",
+        "Product":"Laptop",
+        "Rating":5.0,
+        "Feedback":"Excellent product!",
+        "Date":1704067200000
+    },
+    {
+        "Feedback_ID":2,
+        "Customer_Name":"Bob",
+        "Product":"Phone",
+        "Rating":4.0,
+        "Feedback":"Good, but delivery was late.",
+        "Date":1704153600000
+    },
+    {
+        "Feedback_ID":3,
+        "Customer_Name":"Charlie",
+        "Product":"Shoes",
+        "Rating":3.0,
+        "Feedback":"Average quality.",
+        "Date":1704240000000
+    },
+    {
+        "Feedback_ID":4,
+        "Customer_Name":"David",
+        "Product":"Watch",
+        "Rating":5.0,
+        "Feedback":"Loved it!",
+        "Date":1704240000000
+    },
+    {
+        "Feedback_ID":5,
+        "Customer_Name":"Eve",
+        "Product":"Laptop",
+        "Rating":4.0,
+        "Feedback":"No feedback provided",
+        "Date":1704326400000
+    },
+    {
+        "Feedback_ID":6,
+        "Customer_Name":"Frank",
+        "Product":"Shoes",
+        "Rating":4.0,
+        "Feedback":"Satisfactory.",
+        "Date":1704412800000
+    },
+    {
+        "Feedback_ID":1,
+        "Customer_Name":"Alice",
+        "Product":"Laptop",
+        "Rating":5.0,
+        "Feedback":"Excellent product!",
+        "Date":1704067200000
+    },
+    {
+        "Feedback_ID":2,
+        "Customer_Name":"Bob",
+        "Product":"Phone",
+        "Rating":4.0,
+        "Feedback":"Good, but delivery was late.",
+        "Date":1704153600000
+    },
+    {
+        "Feedback_ID":3,
+        "Customer_Name":"Charlie",
+        "Product":"Shoes",
+        "Rating":3.0,
+        "Feedback":"Average quality.",
+        "Date":1704240000000
+    },
+    {
+        "Feedback_ID":4,
+        "Customer_Name":"David",
+        "Product":"Watch",
+        "Rating":5.0,
+        "Feedback":"Loved it!",
+        "Date":1704240000000
+    },
+    {
+        "Feedback_ID":5,
+        "Customer_Name":"Eve",
+        "Product":"Laptop",
+        "Rating":4.0,
+        "Feedback":"No feedback provided",
+        "Date":1704326400000
+    },
+    {
+        "Feedback_ID":6,
+        "Customer_Name":"Frank",
+        "Product":"Shoes",
+        "Rating":4.0,
+        "Feedback":"Satisfactory.",
+        "Date":1704412800000
+    }
+]
